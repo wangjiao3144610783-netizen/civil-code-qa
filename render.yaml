@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: civil-code-qa
+    runtime: docker
+    plan: free
+    envVars:
+      - key: ZHIPU_KEY
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
